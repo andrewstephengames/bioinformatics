@@ -1,0 +1,9 @@
+Calculate transition matrix for each model and integrate the two matrices into one logarithmic matrix.
+
+s0 = ACGTATCGATTCGATATCATACACGTAT
+s1 = ACGTAATCCTATCTTACTATTCTACTCAGTCCC
+
+Tr+ft = counts(D+ft)/counts(N+f)
+Tr-ft = counts(D-ft)/counts(N-f)
+
+LLM = log2 (observed/expected) = log2(p_i+1,j+1/b_i+1,j+1)
