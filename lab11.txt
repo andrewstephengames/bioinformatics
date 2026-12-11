@@ -1,0 +1,53 @@
+s = ATTCGAATCCATTAG
+ ATGC
+A1310
+T1202
+G1000
+C1011
+
+ ATGC
+A
+T
+G
+C
+
+ AB
+A01
+B00
+
+ AB
+A01
+B10
+
+ AB
+A01
+B0.50.5
+
+ AB
+A0.50.5
+B0.50.5
+
+ ABC
+A0.30.30.3
+B001
+C0.50.50
+
+ ABCD (denoted M)
+A0.60.20.20
+B00.20.80
+C0.5000.50
+D0.50.500
+
+If we start in one state, probability of machine being in one particular state in n steps.
+A = (1 0 0 0)
+             A   B   C  D
+A1 = A*M = (0.6 0.2 0.2 0)
+A2 = A1*M = (0.46 0.16 0.28 0.1)
+A3 = A2*M = (0.466 0.174 0.22 0.14)
+A4 = A3*M = (0.4596 0.198 0.2324 0.11)
+A5 = A4*M = (0.447 0.1865 0.2543 0.1162)
+A6 = A5*M = (0.4514 0.1848 0.2386 0.1252)
+
+graph of different colour/shape line for each component
+y = probability (%)
+x = step number
